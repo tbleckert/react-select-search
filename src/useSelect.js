@@ -62,7 +62,7 @@ export default function useSelect({
         useFuzzySearch ? fuzzySearch : null,
         ...(filterOptions ? filterOptions : []),
     ];
-    const filteredOptions = groupOptions(reduce(middleware, options, q));
+    const filteredOptions = reduce(middleware, options, q);
     const [keyHandlers, highlighted, setHighlighted] = useHighlight(
         filteredOptions,
         onSelect,
@@ -76,7 +76,7 @@ export default function useSelect({
         value: getValue(option),
         fetching,
         highlighted,
-        options: filteredOptions,
+        options: groupOptions(filteredOptions),
         displayValue: getDisplayValue(option, options, placeholder),
     };
 
