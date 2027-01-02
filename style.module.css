@@ -1,4 +1,7 @@
 .container {
+    box-sizing: border-box;
+    width: 300px;
+    max-width: 100%;
     border-radius: 10px;
     background: #ffff;
     box-shadow: 0 16px 40px rgba(0, 0, 0, 0.05);
@@ -12,6 +15,8 @@
 }
 
 .options {
+    margin: 0;
+    padding: 0;
     list-style: none;
 }
 
